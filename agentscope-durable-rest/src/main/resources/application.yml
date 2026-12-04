@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: agentscope-durable-rest
+  main:
+    banner-mode: "off"
+server:
+  address: 127.0.0.1
+  port: 8080
+durable:
+  http-server:
+    data-directory: durable-rest-data
+    namespace: demo
